@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Personal Autobiography Web Page</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #000;
+    background-color: #fff;
+}
+
+
+header {
+    background: linear-gradient(to right, #0a0a8f, #0000cc);
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+}
+
+header h1 {
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #f5f0e6;
+    padding: 8px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: pink;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 10px;
+}
+
+
+article h2 {
+    font-size: 15px;
+    margin-bottom: 8px;
+    
+}
+
+article h3 {
+    font-size: 14px;
+    margin: 10px 0 5px;
+}
+
+
+.profile {
+    display: flex;
+    gap: 15px;
+    margin: 10px 0;
+}
+
+.profile img {
+    width: 120px;
+    border: 1px solid #000;
+}
+
+
+p {
+    text-align: justify;
+    margin-bottom: 8px;
+}
+
+
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+
+#hobbies section {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+}
+
+
+.favorites-grid {
+    display: block;
+}
+
+.favorites-grid figure {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.favorites-grid img {
+    width: 120px;
+    border: 1px solid #000;
+}
+
+
+figcaption {
+    font-size: 13px;
+}
+
+
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    border-top: 2px solid #000;
+    text-align: center;
+    font-size: 12px;
+}
+
+    </style>
+
+</head>
+<body>
+
+    
+  
+<!-- HEADER -->
+    <header>
+        <h1>My Autobiography</h1>
+     <nav>
+            <ul>
+                <li><a href="#about">About Myself</a></li>
+                <li><a href="#hobbies">My Hobbies</a></li>
+                <li><a href="#favorites">My Favorites</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT MYSELF -->
+        <article id="about">
+            <h2>About Myself</h2>
+
+            <section class="profile">
+                <figure>
+                    <img src="photo.jfif" alt="My Profile Picture">
+                    <figcaption>My Profile</figcaption>
+                </figure>
+
+                <section class="info">
+                    <p><strong>Name:</strong> Charmyn Balen</p>
+                    <p><strong>Birthdate:</strong> october 2, 2005</p>
+                    <p><strong>Address:</strong> culit</p>
+                    <p><strong>Job:</strong> Student</p>
+                </section>
+            </section>
+
+            <section>
+                <h3>My Childhood</h3>
+                <p>
+                    My childhood was full of joys and happiness.
+                </p>
+            </section>
+
+            <section>
+                <h3>My Teenage Life</h3>
+                <p>
+                    During my teenage years, I discovered my interests, hobbies, and goals in life.
+                </p>
+            </section>
+
+            <section>
+                <h3>My Adulthood</h3>
+                <p>
+                    As I grow older, I aim to improve myself, especially in my studies and future career.
+                </p>
+            </section>
+        </article>
+<hr>
+        <!-- MY HOBBIES -->
+        <article id="hobbies">
+            <h2>My Hobbies</h2>
+
+            <section>
+                <h3>My Hobbies Inside our Home</h3>
+                <ul>
+                    <li>Watching drama</li>
+                    <li>Crochet</li>
+                    <li>Playing online games</li>
+                </ul>
+            </section>
+
+            <section>
+                <h3>My Hobbies Outside our Home</h3>
+                <ul>
+                    <li>Walking</li>
+                    <li>Spending time with friends</li>
+                    <li>Skating</li>
+                </ul>
+            </section>
+        </article>
+<hr>
+        <!-- MY FAVORITES -->
+        <article id="favorites">
+            <h2>My Favorites</h2>
+
+            <section class="favorites-grid">
+                <figure>
+                    <img src="Beauty Gonzales.jpg" alt="Beauty Gonzales.jpg Favorite Artist">
+                    <figcaption>
+                        <strong>My Favorite Artist</strong>
+                        <p>My favorite artist is Beauty Gonzales. I admire this artist because of her drama and beauty.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="chicken food.webp" alt="My Favorite Food">
+                    <figcaption>
+                        <strong>My Favorite Food</strong>
+                        <p>This is my favorite food because it is delicious and comforting.</p>
+                    </figcaption>
+                </figure>
+
+                <figure>
+                    <img src="siargao.webp" alt="My Favorite Place">
+                    <figcaption>
+                        <strong>My Favorite Place</strong>
+                        <p>My favorite place is siargao because of its powdery white sand, crystal-clear waters,
+                             and relaxing.</p>
+                    </figcaption>
+                </figure>
+            </section>
+        </article>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+              <p>&copy; 2026 Balen. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
